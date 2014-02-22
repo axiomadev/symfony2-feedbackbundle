@@ -20,7 +20,7 @@ class FeedbackAdmin extends Admin
 
     public function getIcon()
     {
-        return 'feedback.png';
+        return 'bundles/feedback/icons/feedback.png';
     }
 
     protected function configureRoutes(RouteCollection $collection)
