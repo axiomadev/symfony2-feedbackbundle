@@ -1,0 +1,11 @@
+parameters:
+    axioma.feedback.admin.group: 'Контент'
+    axioma.feedback.admin.label: 'Обратная связь'
+    axioma.feedback.admin.manager_type: orm
+
+services:
+    axioma.admin.feedback:
+        class: Axioma\FeedbackBundle\Admin\FeedbackAdmin
+        arguments: [null, Axioma\FeedbackBundle\Entity\Feedback, null]
+        tags:
+            - { name: sonata.admin, manager_type: %axioma.feedback.admin.manager_type%, group: %axioma.email_template.admin.group%, label: %axioma.email_template.admin.label% }
