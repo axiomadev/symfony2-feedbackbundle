@@ -36,7 +36,7 @@ class Feedback
      * @Assert\NotBlank(message = "Email should not be blank")
      * @Assert\Email(
      *     message = "The email '{{ value }}' is not a valid email.",
-     *     checkMX = true
+     *     checkMX = false
      * )
      */
     private $email;
@@ -72,7 +72,7 @@ class Feedback
 
     /**
      * @var \DateTime
-     * 
+     *
      * @Gedmo\Timestampable(on="create")
      * @ORM\Column(type="datetime", nullable=true)
      */
@@ -252,7 +252,7 @@ class Feedback
 
     /**
      * Is checked
-     * 
+     *
      * Alias for self::getChecked()
      *
      * @return bool

@@ -41,7 +41,7 @@ class FeedbackAdmin extends Admin
             ->add('email', 'text', array('read_only' => true, 'required' => false, 'label' => 'Эл. почта'))
             ->add('phone', 'text', array('read_only' => true, 'required' => false, 'label' => 'Телефон'))
             ->add('content', 'textarea', array('read_only' => true, 'required' => false, 'label' => 'Текст'))
-            ->add('createdAt', null, array('read_only' => true, 'label' => 'Дата создания'))
+            ->add('createdAt', null, array('disabled' => true, 'label' => 'Дата создания'))
             ->add('ipAddress', 'text', array('read_only' => true, 'required' => false, 'label' => 'IP'))
             ->add('checked', null, array('read_only' => false, 'required' => false, 'label' => 'Обработан?'));
     }
