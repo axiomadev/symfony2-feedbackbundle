@@ -82,6 +82,14 @@ class FeedbackAdmin extends Admin
             ->add('name', null, array('label' => 'Имя'))
             ->add('email', null, array('label' => 'Эл. почта'))
             ->add('checked', null, array('label' => 'Обработан?'))
-            ->add('createdAt', null, array('label' => 'Дата создания'));
+            ->add(
+                'createdAt',
+                'doctrine_orm_date_range',
+                array('label' => 'Дата создания'),
+                null,
+                array('widget' => 'single_text', 'attr' => array(
+                    'style' => 'width: 150px'
+                ))
+            );
     }
 }
