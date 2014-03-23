@@ -1,0 +1,20 @@
+Axioma\FeedbackBundle\Entity\Feedback:
+
+  properties:
+      name:
+          - NotBlank:
+              message: "Укажите имя"
+          - Length:
+              max: 255
+              maxMessage: "Максимальная длина 255 символов"
+      email:
+          - Email:
+              message: "Указан некорректный E-Mail"
+              checkMX: false
+          - Length:
+              max: 255
+              maxMessage: "Максимальная длина 255 символов"
+      content:
+          - Length:
+              max: 2000
+              maxMessage: "Максимальная длина 2000 символов"

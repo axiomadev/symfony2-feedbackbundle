@@ -3,7 +3,6 @@
 namespace Axioma\FeedbackBundle\Entity;
 
 use Doctrine\ORM\Mapping AS ORM;
-use Symfony\Component\Validator\Constraints as Assert;
 use Gedmo\Mapping\Annotation as Gedmo;
 
 /**
@@ -24,8 +23,7 @@ class Feedback
     /**
      * @var string
      *
-     * @ORM\Column(type="string", length=255, nullable=true)
-     * @Assert\NotBlank(message = "Name should not be blank")
+     * @ORM\Column(type="string", length=255, nullable=true))
      */
     private $name;
 
@@ -33,11 +31,6 @@ class Feedback
      * @var string
      *
      * @ORM\Column(type="string", length=255, nullable=true)
-     * @Assert\NotBlank(message = "Email should not be blank")
-     * @Assert\Email(
-     *     message = "The email '{{ value }}' is not a valid email.",
-     *     checkMX = false
-     * )
      */
     private $email;
 
@@ -52,7 +45,6 @@ class Feedback
      * @var string
      *
      * @ORM\Column(type="text", nullable=true)
-     * @Assert\NotBlank(message = "Content should not be blank")
      */
     private $content;
 

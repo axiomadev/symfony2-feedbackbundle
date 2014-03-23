@@ -92,4 +92,15 @@ class FeedbackAdmin extends Admin
                 ))
             );
     }
+
+    /**
+     * {@inheritDoc}
+     */
+    public function configure()
+    {
+        parent::configure();
+
+        $this->datagridValues['_sort_by']    = 'createdAt';
+        $this->datagridValues['_sort_order'] = 'DESC';
+    }
 }
