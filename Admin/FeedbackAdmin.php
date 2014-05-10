@@ -84,12 +84,15 @@ class FeedbackAdmin extends Admin
             ->add('checked', null, array('label' => 'Обработан?'))
             ->add(
                 'createdAt',
-                'doctrine_orm_date_range',
+                'doctrine_orm_datetime_range',
                 array('label' => 'Дата создания'),
                 null,
-                array('widget' => 'single_text', 'attr' => array(
-                    'style' => 'width: 150px'
-                ))
+                array(
+                    'date_widget' => 'single_text',
+                    'time_widget' => 'single_text',
+                    'attr' => array(
+                        'style' => 'width: 150px'
+                    ))
             );
     }
 
