@@ -54,7 +54,7 @@ composer update axioma/feedback-bundle
 #### 4. Enable bundles in AppKernel.php
 
 ```php
-new Axioma\PageBundle\FeedbackBundle(),
+new Axioma\FeedbackBundle\FeedbackBundle(),
 ```
 
 #### 5. Install new assets
