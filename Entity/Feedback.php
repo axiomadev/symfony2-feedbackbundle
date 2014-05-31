@@ -4,6 +4,7 @@ namespace Axioma\FeedbackBundle\Entity;
 
 use Doctrine\ORM\Mapping AS ORM;
 use Gedmo\Mapping\Annotation as Gedmo;
+use Symfony\Component\Validator\Constraints as Assert;
 
 /**
  * @ORM\Entity
@@ -31,6 +32,7 @@ class Feedback
      * @var string
      *
      * @ORM\Column(type="string", length=255, nullable=true)
+     * @Assert\Email()
      */
     private $email;
 
